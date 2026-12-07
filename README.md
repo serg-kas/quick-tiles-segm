@@ -1,8 +1,6 @@
 # Quick tiling segmentation
 
-
-
-
+![](https://github.com/serg-kas/quick-tiles-segm/blob/c1d611cfdb3eb632eb3409eabe1311bd6c0acfd6/example.png)
 
 ## Установка и запуск приложения
 
